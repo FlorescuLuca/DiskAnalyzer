@@ -1,0 +1,2 @@
+#pragma once
+#define DISK_ANALYZER_VERSION "@PROJECT_VERSION@"
